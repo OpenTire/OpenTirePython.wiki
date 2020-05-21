@@ -2,7 +2,7 @@ This page will contain information about how to use OpenTire in Python with some
 
 ## Python Requirements
  - Python 3.x
- - A comptuer
+ - A computer
  - A cup of coffee
 
 ## Some example code
